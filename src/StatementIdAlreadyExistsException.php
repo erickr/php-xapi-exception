@@ -18,7 +18,7 @@ namespace Xabbuh\XApi\Common\Exception;
  */
 class StatementIdAlreadyExistsException extends XApiException
 {
-    public function __construct($statementId, \Exception $previous = null)
+    public function __construct($statementId, ?\Exception $previous = null)
     {
         parent::__construct(sprintf('A statement with ID "%s" already exists.', $statementId), 0, $previous);
     }

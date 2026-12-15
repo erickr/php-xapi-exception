@@ -1,6 +1,13 @@
 CHANGELOG
 =========
 
+1.1.0
+-----
+
+* added support for PHP 8.4 and 8.5 (explicitly nullable parameters)
+* dropped support for PHP < 8.0
+* added a PHPUnit test suite
+
 0.2.0
 -----
 
