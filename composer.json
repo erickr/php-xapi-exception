@@ -12,7 +12,10 @@
         }
     ],
     "require": {
-        "php": "^7.4 || ^8.0"
+        "php": "^8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
     },
     "conflict": {
         "xabbuh/xapi-common": "*"
@@ -20,6 +23,11 @@
     "autoload": {
         "psr-4": {
             "Xabbuh\\XApi\\Common\\Exception\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Xabbuh\\XApi\\Common\\Exception\\Tests\\": "tests"
         }
     },
     "extra": {
